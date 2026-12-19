@@ -2,10 +2,10 @@
 layout: default
 ---
 
-<!-- <img class="profile-picture" src="sherlock.jpg"> -->
+<img class="profile-picture" src="{{ '/imgs/profile.jpg' | relative_url }}" alt="Photo of Shahid Raza Ansari">
 
-Hi, I am a software engineer experienced with multiple tech stacks and am quite interested in android apps and backend engineering.<br><br>
-Here, I'll try to write tech blogs about the things which I encounter during software development.
+Hi, I'm **Shahid**, a software engineer who builds Android apps and the backends behind them. On the client I work mostly in Kotlin and Jetpack Compose, on the server in Go, Node.js and Python, and lately I've been spending a lot of my time with LLMs and AI agents.<br><br>
+This is where I write about the things I run into while building software, from Android internals and app security to backend systems and AI tooling. I also teach small [live courses]({{ '/courses' | relative_url }}) on these topics.
 
 * * *
 

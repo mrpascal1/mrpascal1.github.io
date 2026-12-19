@@ -189,3 +189,20 @@ pre {
         margin-top: 12px;
     }
 }
+
+/* Homepage photo: a bit larger than the theme's 85px, centred above the intro on phones */
+
+.content .profile-picture {
+    width: 120px;
+    height: 120px;
+    margin: 4px 0 12px 24px;
+    object-fit: cover;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 500px) {
+    .content .profile-picture {
+        float: none;
+        display: block;
+        margin: 0 auto 16px;
+    }
+}
