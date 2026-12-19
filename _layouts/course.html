@@ -9,7 +9,7 @@ layout: default
   <h2>{{ c.title }}</h2>
   <small>{% include course-meta.html course=c %}</small>
   <p class="course-tagline">{{ c.tagline }}</p>
-  <h4 class="course-book"><u><a href="{{ book_link }}" target="_blank" rel="noopener">{{ book_text }}</a></u></h4>
+  <p class="course-book"><a class="btn-book" href="{{ book_link }}" target="_blank" rel="noopener">{{ book_text }}</a></p>
 
   {{ content }}
 
@@ -67,6 +67,6 @@ layout: default
 
   <hr>
   <p>Ready to join? Book on WhatsApp and I'll share the next batch dates and payment details.</p>
-  <h4 class="course-book"><u><a href="{{ book_link }}" target="_blank" rel="noopener">{{ book_text }}</a></u></h4>
+  <p class="course-book"><a class="btn-book" href="{{ book_link }}" target="_blank" rel="noopener">{{ book_text }}</a></p>
   <p>Not sure this course is right for you? <a href="{% include whatsapp-link.html %}" target="_blank" rel="noopener">Ask me on WhatsApp</a>.</p>
 </div>

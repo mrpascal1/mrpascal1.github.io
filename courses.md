@@ -18,7 +18,7 @@ Live classes in small batches, taught by me. Open a course to see the full sylla
   <small>{% include course-meta.html course=c %}</small>
   <p>{{ c.tagline }}</p>
   {% if c.project %}<p><b>You'll build:</b> {{ c.project }}</p>{% endif %}
-  <h4><u><a href="{{ c.url | relative_url }}">See the syllabus →</a></u> &nbsp; <a class="course-book-small" href="{% include whatsapp-link.html course=c %}" target="_blank" rel="noopener">{% if c.status == "upcoming" %}Join the waitlist{% else %}Book a seat{% endif %}</a></h4>
+  <h4><u><a href="{{ c.url | relative_url }}">See the syllabus →</a></u> &nbsp; <a class="btn-book" href="{% include whatsapp-link.html course=c %}" target="_blank" rel="noopener">{% if c.status == "upcoming" %}Join the waitlist{% else %}Book a seat{% endif %}</a></h4>
 </div>
 {% endfor %}
 

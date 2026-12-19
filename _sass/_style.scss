@@ -212,8 +212,21 @@ pre {
 .course h3 a {
     color: $accent;
 }
-.course-book-small {
-    font-weight: normal;
+.content a.btn-book {
+    display: inline-block;
+    padding: 6px 14px;
+    background: $accent;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    line-height: 1.4;
+    &:hover,
+    &:focus {
+        background: darken($accent, 10%);
+        color: #fff;
+        text-decoration: none;
+    }
 }
 .course-page {
     h2 {
@@ -233,8 +246,8 @@ pre {
     .course-week h4 {
         margin: 14px 0 2px;
     }
-    .course-book u {
-        color: $accent;
+    .course-book {
+        margin: 16px 0;
     }
     .course-faq {
         margin: 10px 0;
