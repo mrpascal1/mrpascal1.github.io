@@ -150,3 +150,42 @@ pre {
 
 @import "typography";
 @import "tables";
+
+/* Homepage: red underlines on the recent post and "View All" links, as before */
+
+.recent u,
+.more u,
+.course h4 u {
+    color: $accent;
+}
+.blog small,
+.course small,
+.course-list small {
+    color: #777;
+}
+
+/* Courses */
+
+.course-list {
+    padding-left: 20px;
+    li {
+        margin: 4px 0;
+    }
+}
+.course {
+    h3 {
+        margin-bottom: 2px;
+    }
+    p {
+        margin: 8px 0;
+    }
+    .course-learn {
+        margin-bottom: 0;
+    }
+    ul {
+        margin-top: 4px;
+    }
+    h4 {
+        margin-top: 12px;
+    }
+}

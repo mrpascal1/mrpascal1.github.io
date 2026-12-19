@@ -17,5 +17,19 @@ Here, I'll try to write tech blogs about the things which I encounter during sof
 * * *
 
 ### Recent Blog
-<div class="blog"><h3><u style="color: #FF0F00"><a href="https://www.shahidraza.me/2026/07/06/building-harness-in-cc.html">Building Your Own Harness in Claude Code</a></u></h3>Claude Code from Anthropic is a powerful agentic coding tool that runs in your terminal, IDE, or other environments. It lets Claude explore codebases, edit files, run commands, and handle complex tasks autonomously.</div>
-<div><h4><u style="color: #FF0F00"><a href="https://www.shahidraza.me/blogs">View All →</a></u></h4></div>
+{% for post in site.posts limit:1 %}
+<div class="blog recent"><h3><u><a href="{{ post.url | relative_url }}">{{ post.title }}</a></u></h3><small>{{ post.date | date: "%-d %B %Y" }}</small>{{ post.excerpt }}</div>
+{% endfor %}
+<div class="more"><h4><u><a href="{{ '/blogs' | relative_url }}">View All →</a></u></h4></div>
+
+* * *
+
+### Live Courses
+Small live batches where I teach what I use at work. Pick one and book a seat on WhatsApp.
+
+<ul class="course-list">
+  {% for c in site.data.courses %}
+    <li><a href="{{ '/courses' | relative_url }}#{{ c.id }}">{{ c.title }}</a> <small>· {{ c.duration }}{% if c.price != "" %} · {{ c.price }}{% endif %}{% if c.status == "upcoming" %} · waitlist{% endif %}</small></li>
+  {% endfor %}
+</ul>
+<div class="more"><h4><u><a href="{{ '/courses' | relative_url }}">See all courses →</a></u></h4></div>

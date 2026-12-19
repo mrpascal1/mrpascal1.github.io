@@ -1,0 +1,19 @@
+{%- comment -%}
+  Builds a wa.me link with a prefilled message.
+  Usage: {% include whatsapp-link.html course=c %}   a course enquiry
+         {% include whatsapp-link.html %}            a general courses question
+         {% include whatsapp-link.html hello=true %} a general hello
+  url_encode turns spaces into "+", which WhatsApp shows literally, so swap them for %20.
+{%- endcomment -%}
+{%- if include.course -%}
+  {%- if include.course.status == "upcoming" -%}
+    {%- capture wa_msg %}Hi Shahid, please add me to the waitlist for your live course "{{ include.course.title }}". Thanks!{% endcapture -%}
+  {%- else -%}
+    {%- capture wa_msg %}Hi Shahid, I'd like to enroll in your live course "{{ include.course.title }}". Could you share the next batch dates and payment details?{% endcapture -%}
+  {%- endif -%}
+{%- elsif include.hello -%}
+  {%- capture wa_msg %}Hi Shahid, I came across your website and wanted to get in touch.{% endcapture -%}
+{%- else -%}
+  {%- capture wa_msg %}Hi Shahid, I have a question about your live courses.{% endcapture -%}
+{%- endif -%}
+https://wa.me/{{ site.whatsapp }}?text={{ wa_msg | url_encode | replace: "+", "%20" }}

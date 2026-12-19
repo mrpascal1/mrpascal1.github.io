@@ -6,6 +6,12 @@
 ├── index.md             # Homepage (layout: default)
 ├── about.md             # About page (layout: default)
 ├── blogs.md             # Blog listing page — iterates site.posts
+├── courses.md           # Live courses page — iterates site.data.courses
+│
+├── _data/
+│   └── courses.yml      # Live courses (homepage list + /courses page)
+├── _includes/
+│   └── whatsapp-link.html  # Builds the prefilled wa.me booking link
 │
 ├── _posts/              # Blog posts — filename format: YYYY-MM-DD-slug.md
 ├── _layouts/
@@ -42,6 +48,10 @@
   ```
 - Use `<!--more-->` after the opening paragraph to define the excerpt shown on the blog listing
 - Optional: `math: true` for posts using MathJax (LaTeX math rendering)
+
+### Homepage
+- "Recent Blog" shows the newest post automatically (`site.posts limit:1`), so publishing a post updates it
+- "Live Courses" lists every course in `_data/courses.yml`
 
 ### Pages
 - Root-level `.md` files with `layout: default` front matter

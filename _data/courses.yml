@@ -1,0 +1,72 @@
+# Live courses shown on /courses and as a teaser on the homepage.
+# DRAFT CONTENT: prices, durations, schedules and outlines are placeholders. Edit freely.
+#
+# Fields
+#   id          short slug, used for the #anchor on /courses
+#   status      open (shows "Book a seat") | upcoming (shows "Join the waitlist")
+#   price       shown as-is, e.g. "₹4,999" (leave empty to hide)
+#   next_batch  e.g. "Starts 10 Jan 2027" (leave empty to hide)
+
+- id: ai-agents
+  title: Build AI agents
+  tagline: Go from single LLM calls to a working agent with tools, memory and a Claude Code harness.
+  level: Intermediate
+  duration: 4 weeks
+  sessions: 8 live sessions
+  schedule: Weekends
+  price: "₹4,999"
+  next_batch: ""
+  status: open
+  outcomes:
+    - How LLMs, prompts and tool calling actually work
+    - Build an agent loop from scratch in Python
+    - Add tools, memory and guardrails
+    - Set up a Claude Code harness for real projects
+
+- id: modern-android
+  title: Modern Android
+  tagline: Ship production apps with Jetpack Compose, coroutines and a clean multi-module setup.
+  level: Intermediate
+  duration: 6 weeks
+  sessions: 12 live sessions
+  schedule: Weekends
+  price: "₹5,999"
+  next_batch: ""
+  status: open
+  outcomes:
+    - Jetpack Compose UI, state and navigation
+    - Coroutines and Flow without the pitfalls
+    - MVVM architecture with Hilt
+    - Gradle convention plugins for multi-module builds
+
+- id: android-security
+  title: Android app security
+  tagline: Protect your apps against rooting, method hooking and runtime tampering.
+  level: Advanced
+  duration: 3 weeks
+  sessions: 6 live sessions
+  schedule: Weekends
+  price: "₹4,499"
+  next_batch: ""
+  status: open
+  outcomes:
+    - How Frida and Xposed hooking works
+    - Root and hook detection that holds up
+    - Runtime code integrity checks
+    - Server-side attestation and response
+
+- id: mobile-system-design
+  title: System design for mobile developers
+  tagline: Understand the backend behind real-time apps, from WebSockets to scaling.
+  level: Intermediate
+  duration: 4 weeks
+  sessions: 8 live sessions
+  schedule: Weekends
+  price: "₹4,999"
+  next_batch: ""
+  status: open
+  outcomes:
+    - Real-time updates with WebSockets at scale
+    - Caching, queues and fan-out
+    - Designing APIs for mobile clients
+    - Practice system design interviews

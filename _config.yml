@@ -6,6 +6,9 @@ google_analytics: "G-TZ67FKMBXR"
 
 tracking_id: G-TZ67FKMBXR
 
+# WhatsApp number for course bookings (country code, no + or spaces)
+whatsapp: "917045621807"
+
 footer: yes
 footer_url: "https://github.com/mrpascal1"
 footer_text: "Made with 💻 in India"
@@ -17,6 +20,8 @@ sass:
 nav:
  - name: "Blogs"
    link: "/blogs"
+ - name: "Courses"
+   link: "/courses"
  - name: "Resume"
    link: "/shahid_raza_resume.pdf"
  - name: "About"
