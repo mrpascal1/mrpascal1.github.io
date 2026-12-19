@@ -16,14 +16,6 @@ This is where I write about the things I run into while building software, from 
 
 * * *
 
-### Recent Blog
-{% for post in site.posts limit:1 %}
-<div class="blog recent"><h3><u><a href="{{ post.url | relative_url }}">{{ post.title }}</a></u></h3><small>{{ post.date | date: "%-d %B %Y" }}</small>{{ post.excerpt }}</div>
-{% endfor %}
-<div class="more"><h4><u><a href="{{ '/blogs' | relative_url }}">View All →</a></u></h4></div>
-
-* * *
-
 ### Live Courses
 Small live batches where I teach what I use at work. Pick one and book a seat on WhatsApp.
 
@@ -33,3 +25,11 @@ Small live batches where I teach what I use at work. Pick one and book a seat on
   {% endfor %}
 </ul>
 <div class="more"><h4><u><a href="{{ '/courses' | relative_url }}">See all courses →</a></u></h4></div>
+
+* * *
+
+### Recent Blog
+{% for post in site.posts limit:1 %}
+<div class="blog recent"><h3><u><a href="{{ post.url | relative_url }}">{{ post.title }}</a></u></h3><small>{{ post.date | date: "%-d %B %Y" }}</small>{{ post.excerpt }}</div>
+{% endfor %}
+<div class="more"><h4><u><a href="{{ '/blogs' | relative_url }}">View All →</a></u></h4></div>
