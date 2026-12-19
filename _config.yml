@@ -14,6 +14,18 @@ footer: yes
 footer_url: "https://github.com/mrpascal1"
 footer_text: "Made with 💻 in India"
 
+# Course pages: one file per course in _courses/, shown at /courses/<file-name>/
+collections:
+    courses:
+        output: true
+        permalink: /courses/:name/
+
+defaults:
+    - scope:
+          type: courses
+      values:
+          layout: course
+
 sass:
     style: compressed
     sass_dir: _sass
@@ -22,7 +34,7 @@ nav:
  - name: "Blogs"
    link: "/blogs"
  - name: "Courses"
-   link: "/courses"
+   link: "/courses/"
  - name: "Resume"
    link: "/shahid_raza_resume.pdf"
  - name: "About"

@@ -206,3 +206,37 @@ pre {
         margin: 0 auto 16px;
     }
 }
+
+/* Course pages (_layouts/course.html) and the /courses overview */
+
+.course h3 a {
+    color: $accent;
+}
+.course-book-small {
+    font-weight: normal;
+}
+.course-page {
+    h2 {
+        margin-bottom: 4px;
+    }
+    .course-tagline {
+        font-size: 1.1em;
+        margin: 12px 0;
+    }
+    h3 {
+        margin-top: 28px;
+        margin-bottom: 4px;
+    }
+    ul {
+        margin-top: 4px;
+    }
+    .course-week h4 {
+        margin: 14px 0 2px;
+    }
+    .course-book u {
+        color: $accent;
+    }
+    .course-faq {
+        margin: 10px 0;
+    }
+}

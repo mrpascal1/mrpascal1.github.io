@@ -1,0 +1,18 @@
+# Shared by every course page. DRAFT CONTENT: check each line is true before publishing.
+
+format:
+  - Small batches, so there's time for your questions in every class
+  - Live online sessions on weekends
+  - Recordings shared after each session
+  - Doubt support on WhatsApp between classes
+  - Hands-on, you write code in every session
+
+faq:
+  - q: I can't attend a session live. What happens?
+    a: You get the recording. Watch it and bring your questions to the next class or ask me on WhatsApp.
+  - q: How do I pay?
+    a: Book a seat on WhatsApp and I'll send you the payment details. Your seat is confirmed once the payment is done.
+  - q: Can I get a refund?
+    a: If you change your mind before the first session, message me and I'll refund you in full.
+  - q: What do I need on my laptop?
+    a: Any laptop that can run the tools for the course, like Android Studio or Python. I'll share a setup guide before the first class.

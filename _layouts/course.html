@@ -1,0 +1,72 @@
+---
+layout: default
+---
+{%- assign c = page -%}
+{%- capture book_text -%}{% if c.status == "upcoming" %}Join the waitlist →{% else %}Book a seat on WhatsApp →{% endif %}{%- endcapture -%}
+{%- capture book_link -%}{% include whatsapp-link.html course=c %}{%- endcapture -%}
+<div class="course-page">
+  <small><a href="{{ '/courses/' | relative_url }}">← All courses</a></small>
+  <h2>{{ c.title }}</h2>
+  <small>{% include course-meta.html course=c %}</small>
+  <p class="course-tagline">{{ c.tagline }}</p>
+  <h4 class="course-book"><u><a href="{{ book_link }}" target="_blank" rel="noopener">{{ book_text }}</a></u></h4>
+
+  {{ content }}
+
+  {% if c.for_you %}
+  <h3>Who it's for</h3>
+  <ul>{% for x in c.for_you %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if c.prerequisites %}
+  <h3>Before you join</h3>
+  <ul>{% for x in c.prerequisites %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if c.outcomes %}
+  <h3>What you'll learn</h3>
+  <ul>{% for x in c.outcomes %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if c.project %}
+  <h3>What you'll build</h3>
+  <p>{{ c.project }}</p>
+  {% endif %}
+
+  {% if c.syllabus %}
+  <h3>Syllabus</h3>
+  {% for w in c.syllabus %}
+  <div class="course-week">
+    <h4>Week {{ forloop.index }} · {{ w.title }}</h4>
+    <ul>{% for t in w.topics %}<li>{{ t }}</li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  {% if c.blog_posts %}
+  <h3>Read how I teach this</h3>
+  <p>These posts from my blog cover parts of the course, so you can see how I explain things before you book.</p>
+  <ul>
+    {% for slug in c.blog_posts %}{% for p in site.posts %}{% if p.slug == slug %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a> <small>· {{ p.date | date: "%-d %B %Y" }}</small></li>
+    {% endif %}{% endfor %}{% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if site.data.course_info.format %}
+  <h3>How the batch works</h3>
+  <ul>{% for x in site.data.course_info.format %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if site.data.course_info.faq %}
+  <h3>FAQ</h3>
+  {% for f in site.data.course_info.faq %}
+  <p class="course-faq"><b>{{ f.q }}</b><br>{{ f.a }}</p>
+  {% endfor %}
+  {% endif %}
+
+  <hr>
+  <p>Ready to join? Book on WhatsApp and I'll share the next batch dates and payment details.</p>
+  <h4 class="course-book"><u><a href="{{ book_link }}" target="_blank" rel="noopener">{{ book_text }}</a></u></h4>
+  <p>Not sure this course is right for you? <a href="{% include whatsapp-link.html %}" target="_blank" rel="noopener">Ask me on WhatsApp</a>.</p>
+</div>

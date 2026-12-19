@@ -2,33 +2,23 @@
 layout: default
 title: Live Courses · Shahid Raza Ansari
 description: Live, small-batch courses on AI agents, modern Android, Android app security and system design for mobile developers.
+permalink: /courses/
 ---
 
 ## Courses
 
-Live classes in small batches, taught by me. Book a seat on WhatsApp and I'll share the next batch dates and payment details.
+Live classes in small batches, taught by me. Open a course to see the full syllabus, what you'll build and how the batch works.
 
-{% for c in site.data.courses %}
+{% assign courses = site.courses | sort: "order" %}
+{% for c in courses %}
 * * *
 
-<div class="course" id="{{ c.id }}">
-  <h3>{{ c.title }}</h3>
-  {%- assign meta = "" | split: "" -%}
-  {%- if c.level != "" %}{% assign meta = meta | push: c.level %}{% endif -%}
-  {%- if c.duration != "" %}{% assign meta = meta | push: c.duration %}{% endif -%}
-  {%- if c.sessions != "" %}{% assign meta = meta | push: c.sessions %}{% endif -%}
-  {%- if c.schedule != "" %}{% assign meta = meta | push: c.schedule %}{% endif -%}
-  {%- if c.price != "" %}{% assign meta = meta | push: c.price %}{% endif -%}
-  {%- if c.next_batch != "" %}{% assign meta = meta | push: c.next_batch %}{% endif %}
-  <small>{{ meta | join: " · " }}</small>
+<div class="course" id="{{ c.slug }}">
+  <h3><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3>
+  <small>{% include course-meta.html course=c %}</small>
   <p>{{ c.tagline }}</p>
-  {% if c.outcomes %}
-  <p class="course-learn">What you'll learn:</p>
-  <ul>
-    {% for o in c.outcomes %}<li>{{ o }}</li>{% endfor %}
-  </ul>
-  {% endif %}
-  <h4><u><a href="{% include whatsapp-link.html course=c %}" target="_blank" rel="noopener">{% if c.status == "upcoming" %}Join the waitlist →{% else %}Book a seat on WhatsApp →{% endif %}</a></u></h4>
+  {% if c.project %}<p><b>You'll build:</b> {{ c.project }}</p>{% endif %}
+  <h4><u><a href="{{ c.url | relative_url }}">See the syllabus →</a></u> &nbsp; <a class="course-book-small" href="{% include whatsapp-link.html course=c %}" target="_blank" rel="noopener">{% if c.status == "upcoming" %}Join the waitlist{% else %}Book a seat{% endif %}</a></h4>
 </div>
 {% endfor %}
 
@@ -36,4 +26,4 @@ Live classes in small batches, taught by me. Book a seat on WhatsApp and I'll sh
 
 Questions about a course? <a href="{% include whatsapp-link.html %}" target="_blank" rel="noopener">Message me on WhatsApp</a>.
 
-[back](./)
+[back]({{ '/' | relative_url }})

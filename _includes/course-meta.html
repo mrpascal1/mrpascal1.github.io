@@ -1,0 +1,13 @@
+{%- comment -%}
+  One line of course facts, e.g. "Intermediate · 4 weeks · 8 live sessions · Weekends · ₹4,999".
+  Usage: {% include course-meta.html course=c %}. Empty fields are left out.
+{%- endcomment -%}
+{%- assign c = include.course -%}
+{%- assign meta = "" | split: "" -%}
+{%- if c.level and c.level != "" %}{% assign meta = meta | push: c.level %}{% endif -%}
+{%- if c.duration and c.duration != "" %}{% assign meta = meta | push: c.duration %}{% endif -%}
+{%- if c.sessions and c.sessions != "" %}{% assign meta = meta | push: c.sessions %}{% endif -%}
+{%- if c.schedule and c.schedule != "" %}{% assign meta = meta | push: c.schedule %}{% endif -%}
+{%- if c.price and c.price != "" %}{% assign meta = meta | push: c.price %}{% endif -%}
+{%- if c.next_batch and c.next_batch != "" %}{% assign meta = meta | push: c.next_batch %}{% endif -%}
+{{- meta | join: " · " -}}
